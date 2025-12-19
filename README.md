@@ -214,9 +214,4 @@ Congratulations, your service will be running on ```localhost:8080``` 🎉
 - In case of face or name mismatch, the endpoint returns a 401 error with details indicating the reason for failure.
 - If an unexpected error occurs during the verification process, a 500 error will be returned with details of the error.
 
-## Contributing 🙌🏽
-If you want to contribute to this project, please open an issue and submit a pull request.
 
-
-## License ⚖️
-This project is made available under the [MIT License](https://github.com/Urias-T/identity_check/blob/main/LICENSE). 
